@@ -1,0 +1,25 @@
+const students = [
+    { name: "Ali", class: 9 },
+    { name: "Ahmed", class: 10 },
+    { name: "Sara", class: 9 },
+    { name: "Ayesha", class: 11 },
+    { name: "Bilal", class: 12 },
+    { name: "Fatima", class: 10 }
+];
+
+const counts: Record<number, number> = {
+    9: 0,
+    10: 0,
+    11: 0,
+    12: 0
+};
+
+for (const student of students) {
+    counts[student.class]++;
+}
+
+for (const classNumber in counts) {
+    console.log(
+        `Class ${classNumber}: ${counts[classNumber]} students`
+    );
+}
